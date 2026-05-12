@@ -1,0 +1,6 @@
+title: "Tech Kūrėjai — Galaxy"
+description: "LT IT Community — Space & constellation concept"
+baseurl: "/site-concept-galaxy"
+url: "https://technical-creators-club.github.io"
+markdown: kramdown
+plugins: [jekyll-feed, jekyll-seo-tag]
